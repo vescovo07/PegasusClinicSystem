@@ -1,0 +1,74 @@
+*{box-sizing:border-box}
+:root{--ink:#143741;--muted:#627985;--teal:#007b73;--line:#dce8e9;--mint:#e3f6f2}
+body{margin:0;background:#f3f7f8;color:var(--ink);font:15px/1.65 "Microsoft YaHei",sans-serif}
+.wrap{width:min(1140px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+header .wrap,.brand,nav,.row,.person,#account{display:flex;align-items:center;gap:14px}
+header .wrap{min-height:76px;justify-content:space-between}
+.brand{font-weight:750;font-size:21px;letter-spacing:1px}
+i{display:grid;place-items:center;width:39px;height:39px;border-radius:14px 14px 14px 4px;background:var(--teal);color:white;font:26px Arial;transform:rotate(-8deg)}
+button,input,select{font:inherit;color:inherit;border-radius:10px;padding:10px 15px;border:1px solid var(--line);background:white;min-width:0}
+button{cursor:pointer;font-weight:600;transition:.18s}
+button:hover{border-color:var(--teal);color:var(--teal);box-shadow:0 3px 9px #05554f0b}
+button:disabled{cursor:default;opacity:.5}
+.primary,.primary:hover{background:var(--teal);color:white;border-color:transparent}
+.primary:hover{background:#00645f}
+.soft,.on{background:var(--mint);color:var(--teal);border-color:transparent}
+.link,nav button{border:0;background:transparent;color:var(--muted)}
+.danger{color:#b43434}
+main{padding:32px 0 60px}
+.hero,.card,dialog{border-radius:20px;padding:26px;background:white;border:1px solid var(--line);box-shadow:0 5px 18px #21485304}
+.hero{background:linear-gradient(110deg,#d5f4ec,#e2f4fb);border:none;position:relative;overflow:hidden;padding:32px 40px}
+.hero svg{position:absolute;bottom:0;right:1%;width:39%;max-height:98%}
+.hero div{position:relative;z-index:1}
+h1,h2,h3,p{margin:0}
+h1{font-size:32px;line-height:1.45;margin:7px 0}
+h2{font-size:23px}
+h3{font-size:19px}
+small,p,label,#account{color:var(--muted);font-size:14px}
+b,.eyebrow{color:var(--teal)}
+.eyebrow{font:bold 12px/2 Arial;letter-spacing:2.6px}
+.auth{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;margin:4vh auto;max-width:1000px}
+.auth .hero{min-height:510px;padding:48px 40px}
+.auth svg{width:100%;right:0}
+.auth .card{padding:36px;align-self:center}
+form,.stack{display:grid;gap:16px}
+label{display:grid;gap:5px}
+input,select{width:100%;color:var(--ink);outline-color:var(--teal)}
+.row{flex-wrap:wrap}
+.between{justify-content:space-between}
+.bar{margin:24px 0 16px}
+.bar input{max-width:300px}
+.grid,.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.badge,.tag{font-size:13px;color:var(--teal);background:var(--mint);padding:4px 10px;border-radius:7px}
+.tag{background:#f0f4f8;color:#597589}
+.avatar{display:grid;place-items:center;background:#dcf3f1;color:#007c77;border-radius:50%;width:54px;height:54px;font:bold 22px 'Microsoft YaHei'}
+.card:nth-child(3n+2) .avatar{background:#e6efff;color:#4564ae}
+.card:nth-child(3n) .avatar{background:#fceede;color:#975b21}
+.person small{display:block;margin-top:3px}
+.times{display:flex;flex-wrap:wrap;gap:8px}
+.times button,.times span{font-size:14px;padding:7px 13px}
+hr{border:0;border-top:1px solid var(--line);margin:0}
+dialog{width:min(490px,94%);color:inherit;box-shadow:0 24px 70px #0d30313b}
+dialog::backdrop{background:#122f3d66;backdrop-filter:blur(4px)}
+#toast{position:fixed;z-index:10;bottom:36px;left:50%;transform:translateX(-50%);background:#143741;color:white;border-radius:12px;padding:14px 24px;max-width:92%}
+.error{color:#b43434}
+.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}
+th,td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line)}
+th{background:#f2f8f8;color:#53727c}
+.empty{text-align:center;padding:42px}
+@media(max-width:780px){
+.auth,.grid{grid-template-columns:1fr}
+.auth{margin:0}
+.auth .hero,.hero{padding:22px;min-height:0}
+.hero svg{display:none}
+header .wrap{flex-wrap:wrap;padding:12px 0;gap:6px}
+nav{order:3;width:100%;gap:3px}
+nav button,.link{padding:8px}
+h1{font-size:24px}
+.card,.auth .card{padding:18px}
+.brand{font-size:17px;gap:7px}
+.row{gap:8px}
+.fields{gap:9px}
+}

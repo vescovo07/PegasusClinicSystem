@@ -1,0 +1,14 @@
+/data/
+/out/
+*.class
+*.log
+*.env
+.env*
+/rds.env.example
+*.pem
+*.key
+*.ppk
+.idea/
+.vscode/
+*.iml
+*.zip
